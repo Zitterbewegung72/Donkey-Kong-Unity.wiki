@@ -1,1 +1,1 @@
-https://www.spriters-resource.com/arcade/dk/sheet/8054/
+http://www.mariouniverse.com/sprites/nes/dk
